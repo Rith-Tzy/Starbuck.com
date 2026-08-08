@@ -1,0 +1,6 @@
+{
+  "name": "Starbucks Coffee",
+  "description": "Premium Starbucks-inspired coffee e-commerce website UI featuring glassmorphism cards, interactive shopping cart, wishlist, categories, best sellers, promotions, and a smooth checkout flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
